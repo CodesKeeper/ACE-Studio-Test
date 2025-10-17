@@ -1,0 +1,1935 @@
+{
+  "ntype": "app",
+  "process": "",
+  "controls": [
+    {
+      "ntype": "qt",
+      "nname": "ACE_Studio",
+      "identifyProperties": {
+        "type": "Application",
+        "appName": "ACE Studio"
+      },
+      "cachedProperties": {
+        "type": "Application",
+        "appName": "ACE Studio",
+        "appPath": "C:\\Program Files\\ACE Studio\\ACE Studio.exe"
+      },
+      "children": [
+        {
+          "ntype": "qt",
+          "nname": "MainStudioWidget",
+          "identifyProperties": {
+            "type": "Window",
+            "className": "MainStudioWidget",
+            "name": "MainStudioWidget"
+          },
+          "cachedProperties": {
+            "className": "MainStudioWidget",
+            "name": "MainStudioWidget",
+            "type": "Window",
+            "windowTitle": "ACE Studio",
+            "boundingRectangle": "[1920,0,1920,1032]"
+          },
+          "children": [
+            {
+              "ntype": "qt",
+              "nname": "centerWidget",
+              "identifyProperties": {
+                "type": "Custom",
+                "className": "QFrame",
+                "name": "centerWidget"
+              },
+              "cachedProperties": {
+                "className": "QFrame",
+                "name": "centerWidget",
+                "type": "Custom",
+                "boundingRectangle": "[1920,0,1920,1032]"
+              },
+              "children": [
+                {
+                  "ntype": "qt",
+                  "nname": "topBarArea",
+                  "identifyProperties": {
+                    "type": "Custom",
+                    "className": "MovableWidgetHelper",
+                    "name": "topBarArea"
+                  },
+                  "cachedProperties": {
+                    "className": "MovableWidgetHelper",
+                    "name": "topBarArea",
+                    "type": "Custom",
+                    "boundingRectangle": "[1921,1,1918,44]"
+                  },
+                  "children": [
+                    {
+                      "ntype": "qt",
+                      "nname": "topbarWidget",
+                      "identifyProperties": {
+                        "type": "Custom",
+                        "className": "DWSTopBarWidget",
+                        "name": "topbarWidget"
+                      },
+                      "cachedProperties": {
+                        "className": "DWSTopBarWidget",
+                        "name": "topbarWidget",
+                        "type": "Custom",
+                        "boundingRectangle": "[1921,1,1918,44]"
+                      },
+                      "children": [
+                        {
+                          "ntype": "qt",
+                          "nname": "DWSTopBarWidgetFrame",
+                          "identifyProperties": {
+                            "type": "Custom",
+                            "className": "QFrame",
+                            "name": "DWSTopBarWidgetFrame"
+                          },
+                          "cachedProperties": {
+                            "className": "QFrame",
+                            "name": "DWSTopBarWidgetFrame",
+                            "type": "Custom",
+                            "boundingRectangle": "[1921,1,1918,44]"
+                          },
+                          "children": [
+                            {
+                              "ntype": "qt",
+                              "nname": "frameLeft",
+                              "identifyProperties": {
+                                "type": "Custom",
+                                "className": "QFrame",
+                                "name": "frameLeft"
+                              },
+                              "cachedProperties": {
+                                "className": "QFrame",
+                                "name": "frameLeft",
+                                "type": "Custom",
+                                "boundingRectangle": "[1921,1,529,43]"
+                              },
+                              "children": [
+                                {
+                                  "ntype": "qt",
+                                  "nname": "menuWidget",
+                                  "identifyProperties": {
+                                    "type": "Custom",
+                                    "className": "MainMenuBarArea",
+                                    "name": "menuWidget"
+                                  },
+                                  "cachedProperties": {
+                                    "className": "MainMenuBarArea",
+                                    "name": "menuWidget",
+                                    "type": "Custom",
+                                    "boundingRectangle": "[1921,15,248,15]"
+                                  },
+                                  "children": [
+                                    {
+                                      "ntype": "qt",
+                                      "nname": "QMenuBar",
+                                      "identifyProperties": {
+                                        "type": "MenuBar",
+                                        "className": "QMenuBar"
+                                      },
+                                      "cachedProperties": {
+                                        "className": "QMenuBar",
+                                        "type": "MenuBar",
+                                        "boundingRectangle": "[1921,15,248,15]"
+                                      },
+                                      "children": [
+                                        {
+                                          "ntype": "qt",
+                                          "nname": "File",
+                                          "identifyProperties": {
+                                            "type": "MenuBarItem",
+                                            "text": "File   "
+                                          },
+                                          "cachedProperties": {
+                                            "itemIndex": 0,
+                                            "text": "File   ",
+                                            "type": "MenuBarItem",
+                                            "boundingRectangle": "[1935,15,30,15]"
+                                          },
+                                          "image": {
+                                            "imgPath": "_qt.png",
+                                            "rect": "0,0,30,15"
+                                          }
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "ntype": "qt",
+                              "nname": "frameRight",
+                              "identifyProperties": {
+                                "type": "Custom",
+                                "className": "QFrame",
+                                "name": "frameRight"
+                              },
+                              "cachedProperties": {
+                                "className": "QFrame",
+                                "name": "frameRight",
+                                "type": "Custom",
+                                "boundingRectangle": "[3433,1,406,43]"
+                              },
+                              "children": [
+                                {
+                                  "ntype": "qt",
+                                  "nname": "exportAudioCtrl",
+                                  "identifyProperties": {
+                                    "type": "Custom",
+                                    "className": "DWSExportAudioControl",
+                                    "name": "exportAudioCtrl"
+                                  },
+                                  "cachedProperties": {
+                                    "className": "DWSExportAudioControl",
+                                    "name": "exportAudioCtrl",
+                                    "type": "Custom",
+                                    "boundingRectangle": "[3570,6,84,32]"
+                                  },
+                                  "children": [
+                                    {
+                                      "ntype": "qt",
+                                      "nname": "export_btn",
+                                      "identifyProperties": {
+                                        "type": "Custom",
+                                        "className": "QFrame",
+                                        "name": "DWSExportAudioControlFrame"
+                                      },
+                                      "cachedProperties": {
+                                        "className": "QFrame",
+                                        "name": "DWSExportAudioControlFrame",
+                                        "type": "Custom",
+                                        "boundingRectangle": "[3570,6,84,32]"
+                                      },
+                                      "image": {
+                                        "imgPath": "_qt1.png",
+                                        "rect": "0,0,84,32"
+                                      }
+                                    }
+                                  ]
+                                },
+                                {
+                                  "ntype": "qt",
+                                  "nname": "shareCtrl",
+                                  "identifyProperties": {
+                                    "type": "Custom",
+                                    "className": "DWSShareControl",
+                                    "name": "shareCtrl"
+                                  },
+                                  "cachedProperties": {
+                                    "className": "DWSShareControl",
+                                    "name": "shareCtrl",
+                                    "type": "Custom",
+                                    "boundingRectangle": "[3664,6,79,32]"
+                                  },
+                                  "children": [
+                                    {
+                                      "ntype": "qt",
+                                      "nname": "DWSShareControlFrame",
+                                      "identifyProperties": {
+                                        "type": "Custom",
+                                        "className": "QFrame",
+                                        "name": "DWSShareControlFrame"
+                                      },
+                                      "cachedProperties": {
+                                        "className": "QFrame",
+                                        "name": "DWSShareControlFrame",
+                                        "type": "Custom",
+                                        "boundingRectangle": "[3664,6,79,32]"
+                                      },
+                                      "children": [
+                                        {
+                                          "ntype": "qt",
+                                          "nname": "share_btn",
+                                          "identifyProperties": {
+                                            "type": "Label",
+                                            "className": "QLabel",
+                                            "name": "iconImg",
+                                            "text": ""
+                                          },
+                                          "cachedProperties": {
+                                            "className": "QLabel",
+                                            "name": "iconImg",
+                                            "type": "Label",
+                                            "boundingRectangle": "[3664,6,32,32]"
+                                          },
+                                          "image": {
+                                            "imgPath": "_qt5.png",
+                                            "rect": "0,0,32,32"
+                                          }
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ntype": "qt",
+          "nname": "File1",
+          "identifyProperties": {
+            "type": "Menu",
+            "className": "QMenu",
+            "text": "File   "
+          },
+          "cachedProperties": {
+            "className": "QMenu",
+            "text": "File   ",
+            "type": "Menu",
+            "boundingRectangle": "[1927,37,261,363]"
+          },
+          "image": {
+            "imgPath": "_qt1.png",
+            "rect": "0,0,261,363"
+          },
+          "children": [
+            {
+              "ntype": "qt",
+              "nname": "New_Project",
+              "identifyProperties": {
+                "type": "MenuItem",
+                "text": "New Project"
+              },
+              "cachedProperties": {
+                "itemIndex": 0,
+                "text": "New Project",
+                "type": "MenuItem",
+                "boundingRectangle": "[1927,47,261,31]"
+              },
+              "image": {
+                "imgPath": "_qt2.png",
+                "rect": "0,0,261,31"
+              }
+            },
+            {
+              "ntype": "qt",
+              "nname": "Open_Project",
+              "identifyProperties": {
+                "type": "MenuItem",
+                "text": "Open Project"
+              },
+              "cachedProperties": {
+                "itemIndex": 1,
+                "text": "Open Project",
+                "type": "MenuItem",
+                "boundingRectangle": "[1927,78,261,31]"
+              },
+              "image": {
+                "imgPath": "_qt3.png",
+                "rect": "0,0,261,31"
+              }
+            },
+            {
+              "ntype": "qt",
+              "nname": "Save_Project",
+              "identifyProperties": {
+                "type": "MenuItem",
+                "text": "Save Project"
+              },
+              "cachedProperties": {
+                "itemIndex": 2,
+                "text": "Save Project",
+                "type": "MenuItem",
+                "boundingRectangle": "[1927,109,261,31]"
+              },
+              "image": {
+                "imgPath": "_qt4.png",
+                "rect": "0,0,261,31"
+              }
+            },
+            {
+              "ntype": "qt",
+              "nname": "Save_as",
+              "identifyProperties": {
+                "type": "MenuItem",
+                "text": "Save as"
+              },
+              "cachedProperties": {
+                "itemIndex": 3,
+                "text": "Save as",
+                "type": "MenuItem",
+                "boundingRectangle": "[1927,140,261,31]"
+              },
+              "image": {
+                "imgPath": "_qt5.png",
+                "rect": "0,0,261,31"
+              }
+            },
+            {
+              "ntype": "qt",
+              "nname": "Collect_all_files_and_save",
+              "identifyProperties": {
+                "type": "MenuItem",
+                "text": "Collect all files and save"
+              },
+              "cachedProperties": {
+                "itemIndex": 4,
+                "text": "Collect all files and save",
+                "type": "MenuItem",
+                "boundingRectangle": "[1927,171,261,31]"
+              },
+              "image": {
+                "imgPath": "_qt6.png",
+                "rect": "0,0,261,31"
+              }
+            }
+          ]
+        },
+        {
+          "ntype": "qt",
+          "nname": "CommonAlertDialog",
+          "identifyProperties": {
+            "type": "Window",
+            "className": "Dialog",
+            "name": "CommonAlertDialog"
+          },
+          "cachedProperties": {
+            "className": "Dialog",
+            "name": "CommonAlertDialog",
+            "type": "Window",
+            "windowTitle": "Notice",
+            "boundingRectangle": "[2661,356,436,254]"
+          },
+          "children": [
+            {
+              "ntype": "qt",
+              "nname": "fakeFrame",
+              "identifyProperties": {
+                "type": "Custom",
+                "className": "QFrame",
+                "name": "fakeFrame"
+              },
+              "cachedProperties": {
+                "className": "QFrame",
+                "name": "fakeFrame",
+                "type": "Custom",
+                "boundingRectangle": "[2685,380,388,206]"
+              },
+              "children": [
+                {
+                  "ntype": "qt",
+                  "nname": "frame",
+                  "identifyProperties": {
+                    "type": "Custom",
+                    "className": "QFrame",
+                    "name": "frame"
+                  },
+                  "cachedProperties": {
+                    "className": "QFrame",
+                    "name": "frame",
+                    "type": "Custom",
+                    "boundingRectangle": "[2685,380,388,206]"
+                  },
+                  "children": [
+                    {
+                      "ntype": "qt",
+                      "nname": "contentFrame",
+                      "identifyProperties": {
+                        "type": "Custom",
+                        "className": "QFrame",
+                        "name": "contentFrame"
+                      },
+                      "cachedProperties": {
+                        "className": "QFrame",
+                        "name": "contentFrame",
+                        "type": "Custom",
+                        "boundingRectangle": "[2686,413,386,172]"
+                      },
+                      "children": [
+                        {
+                          "ntype": "qt",
+                          "nname": "buttonframe",
+                          "identifyProperties": {
+                            "type": "Custom",
+                            "className": "QFrame",
+                            "name": "buttonframe"
+                          },
+                          "cachedProperties": {
+                            "className": "QFrame",
+                            "name": "buttonframe",
+                            "type": "Custom",
+                            "boundingRectangle": "[2688,533,382,50]"
+                          },
+                          "children": [
+                            {
+                              "ntype": "qt",
+                              "nname": "do_not_save",
+                              "identifyProperties": {
+                                "type": "Button",
+                                "className": "QPushButton",
+                                "name": "actionButton1",
+                                "text": "Do not save"
+                              },
+                              "cachedProperties": {
+                                "className": "QPushButton",
+                                "name": "actionButton1",
+                                "text": "Do not save",
+                                "type": "Button",
+                                "boundingRectangle": "[2821,541,116,34]"
+                              },
+                              "image": {
+                                "imgPath": "_qt.png",
+                                "rect": "0,0,116,34"
+                              }
+                            },
+                            {
+                              "ntype": "qt",
+                              "nname": "keep_all_files",
+                              "identifyProperties": {
+                                "type": "Button",
+                                "className": "QPushButton",
+                                "name": "actionButton0",
+                                "text": "Keep All Files"
+                              },
+                              "cachedProperties": {
+                                "className": "QPushButton",
+                                "name": "actionButton0",
+                                "text": "Keep All Files",
+                                "type": "Button",
+                                "boundingRectangle": "[2696,558,116,34]"
+                              },
+                              "image": {
+                                "imgPath": "_qt7.png",
+                                "rect": "0,0,116,34"
+                              }
+                            },
+                            {
+                              "ntype": "qt",
+                              "nname": "delete_temp_file",
+                              "identifyProperties": {
+                                "type": "Button",
+                                "className": "QPushButton",
+                                "name": "actionButton1",
+                                "text": "Delete"
+                              },
+                              "cachedProperties": {
+                                "className": "QPushButton",
+                                "name": "actionButton1",
+                                "text": "Delete",
+                                "type": "Button",
+                                "boundingRectangle": "[2946,558,116,34]"
+                              },
+                              "image": {
+                                "imgPath": "_qt8.png",
+                                "rect": "0,0,116,34"
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ntype": "qt",
+          "nname": "ExportAudioConfigDialog",
+          "identifyProperties": {
+            "type": "Window",
+            "className": "Dialog",
+            "name": "ExportAudioConfigDialog"
+          },
+          "cachedProperties": {
+            "className": "Dialog",
+            "name": "ExportAudioConfigDialog",
+            "type": "Window",
+            "windowTitle": "Export Audio",
+            "boundingRectangle": "[2685,261,396,517]"
+          },
+          "children": [
+            {
+              "ntype": "qt",
+              "nname": "frame1",
+              "description": "or frame",
+              "identifyProperties": {
+                "type": "Custom",
+                "className": "QFrame",
+                "name": "frame"
+              },
+              "cachedProperties": {
+                "className": "QFrame",
+                "name": "frame",
+                "type": "Custom",
+                "boundingRectangle": "[2685,261,396,517]"
+              },
+              "children": [
+                {
+                  "ntype": "qt",
+                  "nname": "dialogBtnFrame",
+                  "identifyProperties": {
+                    "type": "Custom",
+                    "className": "QFrame",
+                    "name": "dialogBtnFrame"
+                  },
+                  "cachedProperties": {
+                    "className": "QFrame",
+                    "name": "dialogBtnFrame",
+                    "type": "Custom",
+                    "boundingRectangle": "[2686,735,394,42]"
+                  },
+                  "children": [
+                    {
+                      "ntype": "qt",
+                      "nname": "export_confirm",
+                      "description": "or confirmBtn",
+                      "identifyProperties": {
+                        "type": "Button",
+                        "className": "QPushButton",
+                        "name": "confirmBtn",
+                        "text": "Export"
+                      },
+                      "cachedProperties": {
+                        "className": "QPushButton",
+                        "name": "confirmBtn",
+                        "text": "Export",
+                        "type": "Button",
+                        "boundingRectangle": "[2952,735,120,34]"
+                      },
+                      "image": {
+                        "imgPath": "_qt2.png",
+                        "rect": "0,0,120,34"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "ntype": "qt",
+                  "nname": "upFrame",
+                  "identifyProperties": {
+                    "type": "Custom",
+                    "className": "QFrame",
+                    "name": "upFrame"
+                  },
+                  "cachedProperties": {
+                    "className": "QFrame",
+                    "name": "upFrame",
+                    "type": "Custom",
+                    "boundingRectangle": "[2501,325,394,186]"
+                  },
+                  "children": [
+                    {
+                      "ntype": "qt",
+                      "nname": "exportWhatComboBox",
+                      "identifyProperties": {
+                        "type": "Custom",
+                        "className": "CommonComboBox",
+                        "name": "exportWhatComboBox"
+                      },
+                      "cachedProperties": {
+                        "className": "CommonComboBox",
+                        "name": "exportWhatComboBox",
+                        "type": "Custom",
+                        "boundingRectangle": "[2615,325,240,32]"
+                      },
+                      "children": [
+                        {
+                          "ntype": "qt",
+                          "nname": "rendered_track_menu",
+                          "identifyProperties": {
+                            "type": "Custom",
+                            "className": "QWidget",
+                            "name": "CommonComboBoxFrame"
+                          },
+                          "cachedProperties": {
+                            "className": "QWidget",
+                            "name": "CommonComboBoxFrame",
+                            "type": "Custom",
+                            "boundingRectangle": "[2615,325,240,32]"
+                          },
+                          "image": {
+                            "imgPath": "_qt3.png",
+                            "rect": "0,0,240,32"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "ntype": "qt",
+                      "nname": "exportRenderedTrackLabel",
+                      "identifyProperties": {
+                        "type": "Label",
+                        "className": "QLabel",
+                        "name": "exportWhatLabel",
+                        "text": "Rendered Track:"
+                      },
+                      "cachedProperties": {
+                        "className": "QLabel",
+                        "name": "exportWhatLabel",
+                        "text": "Rendered Track:",
+                        "type": "Label",
+                        "boundingRectangle": "[326,361,100,32]"
+                      },
+                      "image": {
+                        "imgPath": "_qt4.png",
+                        "rect": "0,0,100,32"
+                      }
+                    },
+                    {
+                      "ntype": "qt",
+                      "nname": "withoutEffectsCheckBox",
+                      "identifyProperties": {
+                        "type": "CheckBox",
+                        "className": "QCheckBox",
+                        "name": "withBasicFxOffCheckBox",
+                        "text": "Export without effects"
+                      },
+                      "cachedProperties": {
+                        "className": "QCheckBox",
+                        "name": "withBasicFxOffCheckBox",
+                        "text": "Export without effects",
+                        "type": "CheckBox",
+                        "boundingRectangle": "[440,407,240,17]"
+                      },
+                      "image": {
+                        "imgPath": "_qt20.png",
+                        "rect": "0,0,240,17"
+                      }
+                    },
+                    {
+                      "ntype": "qt",
+                      "nname": "exportRangeLabel",
+                      "identifyProperties": {
+                        "type": "Label",
+                        "className": "QLabel",
+                        "name": "exportSectionLabel",
+                        "text": "Export Range:"
+                      },
+                      "cachedProperties": {
+                        "className": "QLabel",
+                        "name": "exportSectionLabel",
+                        "text": "Export Range:",
+                        "type": "Label",
+                        "boundingRectangle": "[326,438,100,32]"
+                      },
+                      "image": {
+                        "imgPath": "_qt21.png",
+                        "rect": "0,0,100,32"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "ntype": "qt",
+                  "nname": "downFrame",
+                  "identifyProperties": {
+                    "type": "Custom",
+                    "className": "QFrame",
+                    "name": "downFrame"
+                  },
+                  "cachedProperties": {
+                    "className": "QFrame",
+                    "name": "downFrame",
+                    "type": "Custom",
+                    "boundingRectangle": "[326,576,394,170]"
+                  },
+                  "children": [
+                    {
+                      "ntype": "qt",
+                      "nname": "exportChannelLabel",
+                      "identifyProperties": {
+                        "type": "Label",
+                        "className": "QLabel",
+                        "name": "exportChannelLabel",
+                        "text": "Channels:"
+                      },
+                      "cachedProperties": {
+                        "className": "QLabel",
+                        "name": "exportChannelLabel",
+                        "text": "Channels:",
+                        "type": "Label",
+                        "boundingRectangle": "[326,576,100,32]"
+                      },
+                      "image": {
+                        "imgPath": "_qt22.png",
+                        "rect": "0,0,100,32"
+                      }
+                    },
+                    {
+                      "ntype": "qt",
+                      "nname": "exportFormatLabel",
+                      "identifyProperties": {
+                        "type": "Label",
+                        "className": "QLabel",
+                        "name": "exportFormatLabel",
+                        "text": "Format:"
+                      },
+                      "cachedProperties": {
+                        "className": "QLabel",
+                        "name": "exportFormatLabel",
+                        "text": "Format:",
+                        "type": "Label",
+                        "boundingRectangle": "[326,622,100,32]"
+                      },
+                      "image": {
+                        "imgPath": "_qt23.png",
+                        "rect": "0,0,100,32"
+                      }
+                    },
+                    {
+                      "ntype": "qt",
+                      "nname": "exportSampleRateLabel",
+                      "identifyProperties": {
+                        "type": "Label",
+                        "className": "QLabel",
+                        "name": "exportSampleRateLabel",
+                        "text": "SampleRate:"
+                      },
+                      "cachedProperties": {
+                        "className": "QLabel",
+                        "name": "exportSampleRateLabel",
+                        "text": "SampleRate:",
+                        "type": "Label",
+                        "boundingRectangle": "[326,668,100,32]"
+                      },
+                      "image": {
+                        "imgPath": "_qt24.png",
+                        "rect": "0,0,100,32"
+                      }
+                    },
+                    {
+                      "ntype": "qt",
+                      "nname": "exportBitDepthLabel",
+                      "identifyProperties": {
+                        "type": "Label",
+                        "className": "QLabel",
+                        "name": "exportBitDepthLabel",
+                        "text": "Bit Depth:"
+                      },
+                      "cachedProperties": {
+                        "className": "QLabel",
+                        "name": "exportBitDepthLabel",
+                        "text": "Bit Depth:",
+                        "type": "Label",
+                        "boundingRectangle": "[35,663,100,32]"
+                      },
+                      "image": {
+                        "imgPath": "_qt27.png",
+                        "rect": "0,0,100,32"
+                      }
+                    },
+                    {
+                      "ntype": "qt",
+                      "nname": "exportBitRateLabel",
+                      "identifyProperties": {
+                        "type": "Label",
+                        "className": "QLabel",
+                        "name": "exportBitDepthLabel",
+                        "text": "Bit Rate:"
+                      },
+                      "cachedProperties": {
+                        "className": "QLabel",
+                        "name": "exportBitDepthLabel",
+                        "text": "Bit Rate:",
+                        "type": "Label",
+                        "boundingRectangle": "[35,663,100,32]"
+                      },
+                      "image": {
+                        "imgPath": "_qt28.png",
+                        "rect": "0,0,100,32"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ntype": "qt",
+          "nname": "ShareAlertDialog",
+          "identifyProperties": {
+            "type": "Window",
+            "className": "ShareAlertDialog",
+            "name": "ShareAlertDialog"
+          },
+          "cachedProperties": {
+            "className": "ShareAlertDialog",
+            "name": "ShareAlertDialog",
+            "type": "Window",
+            "windowTitle": "Share",
+            "boundingRectangle": "[2662,264,436,552]"
+          },
+          "children": [
+            {
+              "ntype": "qt",
+              "nname": "fakeFrame1",
+              "identifyProperties": {
+                "type": "Custom",
+                "className": "QFrame",
+                "name": "fakeFrame"
+              },
+              "cachedProperties": {
+                "className": "QFrame",
+                "name": "fakeFrame",
+                "type": "Custom",
+                "boundingRectangle": "[2686,288,388,504]"
+              },
+              "children": [
+                {
+                  "ntype": "qt",
+                  "nname": "frame2",
+                  "identifyProperties": {
+                    "type": "Custom",
+                    "className": "QFrame",
+                    "name": "frame"
+                  },
+                  "cachedProperties": {
+                    "className": "QFrame",
+                    "name": "frame",
+                    "type": "Custom",
+                    "boundingRectangle": "[2686,288,388,504]"
+                  },
+                  "children": [
+                    {
+                      "ntype": "qt",
+                      "nname": "contentFrame1",
+                      "identifyProperties": {
+                        "type": "Custom",
+                        "className": "QFrame",
+                        "name": "contentFrame"
+                      },
+                      "cachedProperties": {
+                        "className": "QFrame",
+                        "name": "contentFrame",
+                        "type": "Custom",
+                        "boundingRectangle": "[2686,320,388,472]"
+                      },
+                      "children": [
+                        {
+                          "ntype": "qt",
+                          "nname": "continueFrame",
+                          "identifyProperties": {
+                            "type": "Custom",
+                            "className": "QFrame",
+                            "name": "continueFrame"
+                          },
+                          "cachedProperties": {
+                            "className": "QFrame",
+                            "name": "continueFrame",
+                            "type": "Custom",
+                            "boundingRectangle": "[2711,733,338,44]"
+                          },
+                          "children": [
+                            {
+                              "ntype": "qt",
+                              "nname": "confirm_share",
+                              "identifyProperties": {
+                                "type": "Button",
+                                "className": "QPushButton",
+                                "name": "continueBtn",
+                                "text": "Share"
+                              },
+                              "cachedProperties": {
+                                "className": "QPushButton",
+                                "name": "continueBtn",
+                                "text": "Share",
+                                "type": "Button",
+                                "boundingRectangle": "[2711,733,338,44]"
+                              },
+                              "image": {
+                                "imgPath": "_qt6.png",
+                                "rect": "0,0,338,44"
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ntype": "uia",
+      "nname": "ACE_Studio1",
+      "identifyProperties": {
+        "type": "Window",
+        "automationId": "MainStudioWidget",
+        "appName": "ACE Studio"
+      },
+      "cachedProperties": {
+        "type": "Window",
+        "automationId": "MainStudioWidget",
+        "className": "MainStudioWidget",
+        "title": "ACE Studio",
+        "boundingRectangle": "[1920,0,1920,1032]",
+        "appName": "ACE Studio",
+        "appPath": "C:\\Program Files\\ACE Studio\\ACE Studio.exe"
+      },
+      "children": [
+        {
+          "ntype": "uia",
+          "nname": "Save_Project_As",
+          "identifyProperties": {
+            "type": "Window",
+            "className": "#32770",
+            "title": "Save Project As"
+          },
+          "cachedProperties": {
+            "type": "Window",
+            "className": "#32770",
+            "title": "Save Project As",
+            "value": false,
+            "boundingRectangle": "[2099,163,763,658]"
+          },
+          "children": [
+            {
+              "ntype": "uia",
+              "nname": "DUIViewWndClassName",
+              "identifyProperties": {
+                "type": "Pane",
+                "className": "DUIViewWndClassName"
+              },
+              "cachedProperties": {
+                "type": "Pane",
+                "className": "DUIViewWndClassName",
+                "value": false,
+                "boundingRectangle": "[2107,250,747,504]"
+              },
+              "children": [
+                {
+                  "ntype": "uia",
+                  "nname": "文件名:",
+                  "identifyProperties": {
+                    "type": "ComboBox",
+                    "automationId": "FileNameControlHost",
+                    "name": "文件名:"
+                  },
+                  "cachedProperties": {
+                    "type": "ComboBox",
+                    "automationId": "FileNameControlHost",
+                    "className": "AppControlHost",
+                    "name": "文件名:",
+                    "accessKey": "Alt+N",
+                    "value": "Untitled.acep",
+                    "boundingRectangle": "[2232,665,617,25]"
+                  },
+                  "children": [
+                    {
+                      "ntype": "uia",
+                      "nname": "save_file_name",
+                      "identifyProperties": {
+                        "type": "Edit",
+                        "className": "Edit",
+                        "name": "文件名:"
+                      },
+                      "cachedProperties": {
+                        "type": "Edit",
+                        "automationId": "1001",
+                        "className": "Edit",
+                        "name": "文件名:",
+                        "value": "Untitled.acep",
+                        "boundingRectangle": "[2235,668,594,19]"
+                      },
+                      "image": {
+                        "imgPath": "_uia.png",
+                        "rect": "0,0,594,19"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "ntype": "uia",
+              "nname": "save_proj",
+              "identifyProperties": {
+                "type": "Button",
+                "className": "Button",
+                "name": "保存(S)"
+              },
+              "cachedProperties": {
+                "type": "Button",
+                "automationId": "1",
+                "className": "Button",
+                "name": "保存(S)",
+                "value": false,
+                "boundingRectangle": "[2649,770,88,26]"
+              },
+              "image": {
+                "imgPath": "_uia1.png",
+                "rect": "0,0,88,26"
+              }
+            }
+          ]
+        },
+        {
+          "ntype": "uia",
+          "nname": "QFrame",
+          "identifyProperties": {
+            "type": "Custom",
+            "automationId": "MainStudioWidget.centerWidget"
+          },
+          "cachedProperties": {
+            "type": "Custom",
+            "automationId": "MainStudioWidget.centerWidget",
+            "className": "QFrame",
+            "boundingRectangle": "[1920,0,1920,1032]"
+          },
+          "children": [
+            {
+              "ntype": "uia",
+              "nname": "MovableWidgetHelper",
+              "identifyProperties": {
+                "type": "Group",
+                "automationId": "MainStudioWidget.centerWidget.topBarArea"
+              },
+              "cachedProperties": {
+                "type": "Group",
+                "automationId": "MainStudioWidget.centerWidget.topBarArea",
+                "className": "MovableWidgetHelper",
+                "boundingRectangle": "[1921,1,1918,44]"
+              },
+              "children": [
+                {
+                  "ntype": "uia",
+                  "nname": "DWSTopBarWidget",
+                  "identifyProperties": {
+                    "type": "Group",
+                    "automationId": "MainStudioWidget.centerWidget.topBarArea.topbarWidget"
+                  },
+                  "cachedProperties": {
+                    "type": "Group",
+                    "automationId": "MainStudioWidget.centerWidget.topBarArea.topbarWidget",
+                    "className": "DWSTopBarWidget",
+                    "boundingRectangle": "[1921,1,1918,44]"
+                  },
+                  "children": [
+                    {
+                      "ntype": "uia",
+                      "nname": "QFrame1",
+                      "identifyProperties": {
+                        "type": "Custom",
+                        "automationId": "MainStudioWidget.centerWidget.topBarArea.topbarWidget.DWSTopBarWidgetFrame"
+                      },
+                      "cachedProperties": {
+                        "type": "Custom",
+                        "automationId": "MainStudioWidget.centerWidget.topBarArea.topbarWidget.DWSTopBarWidgetFrame",
+                        "className": "QFrame",
+                        "boundingRectangle": "[1921,1,1918,44]"
+                      },
+                      "children": [
+                        {
+                          "ntype": "uia",
+                          "nname": "QFrame2",
+                          "identifyProperties": {
+                            "type": "Custom",
+                            "automationId": "MainStudioWidget.centerWidget.topBarArea.topbarWidget.DWSTopBarWidgetFrame.frameLeft"
+                          },
+                          "cachedProperties": {
+                            "type": "Custom",
+                            "automationId": "MainStudioWidget.centerWidget.topBarArea.topbarWidget.DWSTopBarWidgetFrame.frameLeft",
+                            "className": "QFrame",
+                            "boundingRectangle": "[1921,1,469,43]"
+                          },
+                          "image": {
+                            "imgPath": "_uia2.png",
+                            "rect": "0,0,469,43"
+                          },
+                          "children": [
+                            {
+                              "ntype": "uia",
+                              "nname": "DWSProjectStateWidget",
+                              "identifyProperties": {
+                                "type": "Group",
+                                "automationId": "MainStudioWidget.centerWidget.topBarArea.topbarWidget.DWSTopBarWidgetFrame.frameLeft.projStateWidget"
+                              },
+                              "cachedProperties": {
+                                "type": "Group",
+                                "automationId": "MainStudioWidget.centerWidget.topBarArea.topbarWidget.DWSTopBarWidgetFrame.frameLeft.projStateWidget",
+                                "className": "DWSProjectStateWidget",
+                                "boundingRectangle": "[2605,276,127,43]"
+                              },
+                              "children": [
+                                {
+                                  "ntype": "uia",
+                                  "nname": "QWidget",
+                                  "identifyProperties": {
+                                    "type": "Group",
+                                    "automationId": "MainStudioWidget.centerWidget.topBarArea.topbarWidget.DWSTopBarWidgetFrame.frameLeft.projStateWidget.DWSProjectStateWidgetFrame"
+                                  },
+                                  "cachedProperties": {
+                                    "type": "Group",
+                                    "automationId": "MainStudioWidget.centerWidget.topBarArea.topbarWidget.DWSTopBarWidgetFrame.frameLeft.projStateWidget.DWSProjectStateWidgetFrame",
+                                    "className": "QWidget",
+                                    "boundingRectangle": "[2605,276,127,43]"
+                                  },
+                                  "image": {
+                                    "imgPath": "_uia4.png",
+                                    "rect": "0,0,127,43"
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "ntype": "uia",
+              "nname": "QFrame3",
+              "identifyProperties": {
+                "type": "Custom",
+                "automationId": "MainStudioWidget.centerWidget.nonTopbarArea"
+              },
+              "cachedProperties": {
+                "type": "Custom",
+                "automationId": "MainStudioWidget.centerWidget.nonTopbarArea",
+                "className": "QFrame",
+                "boundingRectangle": "[1921,45,1918,986]"
+              },
+              "children": [
+                {
+                  "ntype": "uia",
+                  "nname": "QFrame4",
+                  "identifyProperties": {
+                    "type": "Custom",
+                    "automationId": "MainStudioWidget.centerWidget.nonTopbarArea.nonSidebarArea"
+                  },
+                  "cachedProperties": {
+                    "type": "Custom",
+                    "automationId": "MainStudioWidget.centerWidget.nonTopbarArea.nonSidebarArea",
+                    "className": "QFrame",
+                    "boundingRectangle": "[1921,45,1918,986]"
+                  },
+                  "children": [
+                    {
+                      "ntype": "uia",
+                      "nname": "CommonSplitter",
+                      "identifyProperties": {
+                        "type": "Custom",
+                        "automationId": "MainStudioWidget.centerWidget.nonTopbarArea.nonSidebarArea.nonSidebarAreaSplitter"
+                      },
+                      "cachedProperties": {
+                        "type": "Custom",
+                        "automationId": "MainStudioWidget.centerWidget.nonTopbarArea.nonSidebarArea.nonSidebarAreaSplitter",
+                        "className": "CommonSplitter",
+                        "boundingRectangle": "[1921,45,1918,986]"
+                      },
+                      "children": [
+                        {
+                          "ntype": "uia",
+                          "nname": "QWidget1",
+                          "identifyProperties": {
+                            "type": "Group",
+                            "automationId": "MainStudioWidget.centerWidget.nonTopbarArea.nonSidebarArea.nonSidebarAreaSplitter.rightBuswidget"
+                          },
+                          "cachedProperties": {
+                            "type": "Group",
+                            "automationId": "MainStudioWidget.centerWidget.nonTopbarArea.nonSidebarArea.nonSidebarAreaSplitter.rightBuswidget",
+                            "className": "QWidget",
+                            "boundingRectangle": "[1921,45,1918,986]"
+                          },
+                          "children": [
+                            {
+                              "ntype": "uia",
+                              "nname": "QFrame5",
+                              "identifyProperties": {
+                                "type": "Custom",
+                                "automationId": "MainStudioWidget.centerWidget.nonTopbarArea.nonSidebarArea.nonSidebarAreaSplitter.rightBuswidget.BotFrame"
+                              },
+                              "cachedProperties": {
+                                "type": "Custom",
+                                "automationId": "MainStudioWidget.centerWidget.nonTopbarArea.nonSidebarArea.nonSidebarAreaSplitter.rightBuswidget.BotFrame",
+                                "className": "QFrame",
+                                "boundingRectangle": "[1921,45,1918,986]"
+                              },
+                              "children": [
+                                {
+                                  "ntype": "uia",
+                                  "nname": "CommonSplitter1",
+                                  "identifyProperties": {
+                                    "type": "Custom",
+                                    "automationId": "MainStudioWidget.centerWidget.nonTopbarArea.nonSidebarArea.nonSidebarAreaSplitter.rightBuswidget.BotFrame.splitter"
+                                  },
+                                  "cachedProperties": {
+                                    "type": "Custom",
+                                    "automationId": "MainStudioWidget.centerWidget.nonTopbarArea.nonSidebarArea.nonSidebarAreaSplitter.rightBuswidget.BotFrame.splitter",
+                                    "className": "CommonSplitter",
+                                    "boundingRectangle": "[1921,45,1918,986]"
+                                  },
+                                  "children": [
+                                    {
+                                      "ntype": "uia",
+                                      "nname": "QFrame6",
+                                      "identifyProperties": {
+                                        "type": "Custom",
+                                        "automationId": "MainStudioWidget.centerWidget.nonTopbarArea.nonSidebarArea.nonSidebarAreaSplitter.rightBuswidget.BotFrame.splitter.trackViewFrame"
+                                      },
+                                      "cachedProperties": {
+                                        "type": "Custom",
+                                        "automationId": "MainStudioWidget.centerWidget.nonTopbarArea.nonSidebarArea.nonSidebarAreaSplitter.rightBuswidget.BotFrame.splitter.trackViewFrame",
+                                        "className": "QFrame",
+                                        "boundingRectangle": "[1921,45,1918,986]"
+                                      },
+                                      "children": [
+                                        {
+                                          "ntype": "uia",
+                                          "nname": "QWidget2",
+                                          "identifyProperties": {
+                                            "type": "Group",
+                                            "automationId": "MainStudioWidget.centerWidget.nonTopbarArea.nonSidebarArea.nonSidebarAreaSplitter.rightBuswidget.BotFrame.splitter.trackViewFrame.trackViewArea"
+                                          },
+                                          "cachedProperties": {
+                                            "type": "Group",
+                                            "automationId": "MainStudioWidget.centerWidget.nonTopbarArea.nonSidebarArea.nonSidebarAreaSplitter.rightBuswidget.BotFrame.splitter.trackViewFrame.trackViewArea",
+                                            "className": "QWidget",
+                                            "boundingRectangle": "[1921,45,1918,986]"
+                                          },
+                                          "children": [
+                                            {
+                                              "ntype": "uia",
+                                              "nname": "TrackView",
+                                              "identifyProperties": {
+                                                "type": "Group",
+                                                "className": "TrackView"
+                                              },
+                                              "cachedProperties": {
+                                                "type": "Group",
+                                                "className": "TrackView",
+                                                "boundingRectangle": "[1921,45,1918,986]"
+                                              },
+                                              "children": [
+                                                {
+                                                  "ntype": "uia",
+                                                  "nname": "QWidget3",
+                                                  "identifyProperties": {
+                                                    "type": "Group",
+                                                    "className": "QWidget"
+                                                  },
+                                                  "cachedProperties": {
+                                                    "type": "Group",
+                                                    "className": "QWidget",
+                                                    "boundingRectangle": "[2001,93,1839,939]"
+                                                  },
+                                                  "image": {
+                                                    "imgPath": "_uia5.png",
+                                                    "rect": "0,0,1839,939"
+                                                  }
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ntype": "uia",
+          "nname": "Open_Project1",
+          "identifyProperties": {
+            "type": "Window",
+            "className": "#32770",
+            "title": "Open Project"
+          },
+          "cachedProperties": {
+            "type": "Window",
+            "className": "#32770",
+            "title": "Open Project",
+            "value": false,
+            "boundingRectangle": "[1920,0,1483,920]"
+          },
+          "children": [
+            {
+              "ntype": "uia",
+              "nname": "文件名(N):",
+              "identifyProperties": {
+                "type": "ComboBox",
+                "className": "ComboBox",
+                "name": "文件名(N):"
+              },
+              "cachedProperties": {
+                "type": "ComboBox",
+                "automationId": "1148",
+                "className": "ComboBox",
+                "name": "文件名(N):",
+                "boundingRectangle": "[2120,838,1058,26]"
+              },
+              "children": [
+                {
+                  "ntype": "uia",
+                  "nname": "open_file_name",
+                  "identifyProperties": {
+                    "type": "Edit",
+                    "className": "Edit",
+                    "name": "文件名(N):"
+                  },
+                  "cachedProperties": {
+                    "type": "Edit",
+                    "automationId": "1148",
+                    "className": "Edit",
+                    "name": "文件名(N):",
+                    "boundingRectangle": "[2124,843,1034,17]"
+                  },
+                  "image": {
+                    "imgPath": "_uia9.png",
+                    "rect": "0,0,1034,17"
+                  }
+                }
+              ]
+            },
+            {
+              "ntype": "uia",
+              "nname": "open_proj",
+              "identifyProperties": {
+                "type": "Button",
+                "className": "Button",
+                "name": "打开(O)"
+              },
+              "cachedProperties": {
+                "type": "Button",
+                "automationId": "1",
+                "className": "Button",
+                "name": "打开(O)",
+                "value": false,
+                "boundingRectangle": "[3190,869,88,26]"
+              },
+              "image": {
+                "imgPath": "_uia10.png",
+                "rect": "0,0,88,26"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ntype": "uia",
+      "nname": "Program_Manager",
+      "identifyProperties": {
+        "type": "Pane",
+        "className": "Progman",
+        "name": "Program Manager"
+      },
+      "cachedProperties": {
+        "type": "Pane",
+        "className": "Progman",
+        "name": "Program Manager",
+        "value": false,
+        "boundingRectangle": "[0,0,3840,1080]",
+        "appName": "explorer",
+        "appPath": "C:\\Windows\\explorer.exe"
+      },
+      "children": [
+        {
+          "ntype": "uia",
+          "nname": "桌面",
+          "identifyProperties": {
+            "type": "List",
+            "className": "SysListView32",
+            "name": "桌面"
+          },
+          "cachedProperties": {
+            "type": "List",
+            "automationId": "1",
+            "className": "SysListView32",
+            "name": "桌面",
+            "value": false,
+            "boundingRectangle": "[0,0,3840,1080]"
+          },
+          "image": {
+            "imgPath": "_uia3.png",
+            "rect": "0,0,1920,1080"
+          }
+        }
+      ]
+    },
+    {
+      "ntype": "uia",
+      "nname": "Export_Audio",
+      "identifyProperties": {
+        "type": "Window",
+        "automationId": "ExportAudioConfigDialog",
+        "appName": "ACE Studio"
+      },
+      "cachedProperties": {
+        "type": "Window",
+        "automationId": "ExportAudioConfigDialog",
+        "className": "ExportAudioConfigDialog",
+        "title": "Export Audio",
+        "boundingRectangle": "[2685,261,396,517]",
+        "appName": "ACE Studio",
+        "appPath": "C:\\Program Files\\ACE Studio\\ACE Studio.exe"
+      },
+      "children": [
+        {
+          "ntype": "uia",
+          "nname": "Export_Audio1",
+          "identifyProperties": {
+            "type": "Window",
+            "className": "#32770",
+            "title": "Export Audio"
+          },
+          "cachedProperties": {
+            "type": "Window",
+            "className": "#32770",
+            "title": "Export Audio",
+            "value": false,
+            "boundingRectangle": "[2133,64,1483,920]"
+          },
+          "children": [
+            {
+              "ntype": "uia",
+              "nname": "DUIViewWndClassName1",
+              "identifyProperties": {
+                "type": "Pane",
+                "className": "DUIViewWndClassName"
+              },
+              "cachedProperties": {
+                "type": "Pane",
+                "className": "DUIViewWndClassName",
+                "value": false,
+                "boundingRectangle": "[2141,151,1467,766]"
+              },
+              "children": [
+                {
+                  "ntype": "uia",
+                  "nname": "文件名:1",
+                  "identifyProperties": {
+                    "type": "ComboBox",
+                    "automationId": "FileNameControlHost",
+                    "name": "文件名:"
+                  },
+                  "cachedProperties": {
+                    "type": "ComboBox",
+                    "automationId": "FileNameControlHost",
+                    "className": "AppControlHost",
+                    "name": "文件名:",
+                    "accessKey": "Alt+N",
+                    "value": "music.wav",
+                    "boundingRectangle": "[2266,828,1337,25]"
+                  },
+                  "children": [
+                    {
+                      "ntype": "uia",
+                      "nname": "export_file_name",
+                      "identifyProperties": {
+                        "type": "Edit",
+                        "className": "Edit",
+                        "name": "文件名:"
+                      },
+                      "cachedProperties": {
+                        "type": "Edit",
+                        "automationId": "1001",
+                        "className": "Edit",
+                        "name": "文件名:",
+                        "value": "music.wav",
+                        "boundingRectangle": "[2269,831,1314,19]"
+                      },
+                      "image": {
+                        "imgPath": "_uia11.png",
+                        "rect": "0,0,1314,19"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "ntype": "uia",
+              "nname": "export_save",
+              "identifyProperties": {
+                "type": "Button",
+                "className": "Button",
+                "name": "保存(S)"
+              },
+              "cachedProperties": {
+                "type": "Button",
+                "automationId": "1",
+                "className": "Button",
+                "name": "保存(S)",
+                "value": false,
+                "boundingRectangle": "[3403,933,88,26]"
+              },
+              "image": {
+                "imgPath": "_uia12.png",
+                "rect": "0,0,88,26"
+              }
+            },
+            {
+              "ntype": "uia",
+              "nname": "confirm_save_as",
+              "identifyProperties": {
+                "type": "Window",
+                "className": "#32770",
+                "title": "确认另存为"
+              },
+              "cachedProperties": {
+                "type": "Window",
+                "className": "#32770",
+                "title": "确认另存为",
+                "value": false,
+                "boundingRectangle": "[2689,412,366,146]"
+              },
+              "image": {
+                "imgPath": "_uia13.png",
+                "rect": "0,0,366,146"
+              },
+              "children": [
+                {
+                  "ntype": "uia",
+                  "nname": "confirm_save_as_yes",
+                  "identifyProperties": {
+                    "type": "Button",
+                    "automationId": "CommandButton_6",
+                    "name": "是(Y)"
+                  },
+                  "cachedProperties": {
+                    "type": "Button",
+                    "automationId": "CommandButton_6",
+                    "className": "CCPushButton",
+                    "name": "是(Y)",
+                    "accessKey": "Alt+Y",
+                    "value": false,
+                    "boundingRectangle": "[2895,516,68,25]"
+                  },
+                  "image": {
+                    "imgPath": "_uia14.png",
+                    "rect": "0,0,68,25"
+                  }
+                },
+                {
+                  "ntype": "uia",
+                  "nname": "confirm_save_as_no",
+                  "identifyProperties": {
+                    "type": "Button",
+                    "automationId": "CommandButton_7",
+                    "name": "否(N)"
+                  },
+                  "cachedProperties": {
+                    "type": "Button",
+                    "automationId": "CommandButton_7",
+                    "className": "CCPushButton",
+                    "name": "否(N)",
+                    "accessKey": "Alt+N",
+                    "value": false,
+                    "boundingRectangle": "[2969,516,68,25]"
+                  },
+                  "image": {
+                    "imgPath": "_uia15.png",
+                    "rect": "0,0,68,25"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ntype": "ptn",
+      "nname": "selected_tracks",
+      "identifyProperties": {
+        "imagePath": "pattern1.png"
+      },
+      "cachedProperties": {
+        "boundingRectangle": "[0,0,238,28]"
+      },
+      "image": {
+        "imgPath": "pattern1.png",
+        "rect": "0,0,238,28"
+      }
+    },
+    {
+      "ntype": "ptn",
+      "nname": "master",
+      "identifyProperties": {
+        "imagePath": "pattern2.png"
+      },
+      "cachedProperties": {
+        "boundingRectangle": "[0,0,239,30]"
+      },
+      "image": {
+        "imgPath": "pattern2.png",
+        "rect": "0,0,239,30"
+      }
+    },
+    {
+      "ntype": "ptn",
+      "nname": "all_individual_tracks",
+      "identifyProperties": {
+        "imagePath": "pattern3.png"
+      },
+      "cachedProperties": {
+        "boundingRectangle": "[0,0,238,30]"
+      },
+      "image": {
+        "imgPath": "pattern3.png",
+        "rect": "0,0,238,30"
+      }
+    },
+    {
+      "ntype": "ptn",
+      "nname": "whole_projects",
+      "identifyProperties": {
+        "imagePath": "pattern4.png"
+      },
+      "cachedProperties": {
+        "boundingRectangle": "[0,0,239,29]"
+      },
+      "image": {
+        "imgPath": "pattern4.png",
+        "rect": "0,0,239,29"
+      }
+    },
+    {
+      "ntype": "ptn",
+      "nname": "clip_loop",
+      "identifyProperties": {
+        "imagePath": "pattern5.png"
+      },
+      "cachedProperties": {
+        "boundingRectangle": "[0,0,238,30]"
+      },
+      "image": {
+        "imgPath": "pattern5.png",
+        "rect": "0,0,238,30"
+      }
+    },
+    {
+      "ntype": "ptn",
+      "nname": "mono",
+      "identifyProperties": {
+        "imagePath": "pattern6.png"
+      },
+      "cachedProperties": {
+        "boundingRectangle": "[0,0,122,28]"
+      },
+      "image": {
+        "imgPath": "pattern6.png",
+        "rect": "0,0,122,28"
+      }
+    },
+    {
+      "ntype": "ptn",
+      "nname": "stereo",
+      "identifyProperties": {
+        "imagePath": "pattern7.png"
+      },
+      "cachedProperties": {
+        "boundingRectangle": "[0,0,122,30]"
+      },
+      "image": {
+        "imgPath": "pattern7.png",
+        "rect": "0,0,122,30"
+      }
+    },
+    {
+      "ntype": "ptn",
+      "nname": "audio_wav",
+      "identifyProperties": {
+        "imagePath": "pattern8.png"
+      },
+      "cachedProperties": {
+        "boundingRectangle": "[0,0,121,30]"
+      },
+      "image": {
+        "imgPath": "pattern8.png",
+        "rect": "0,0,121,30"
+      }
+    },
+    {
+      "ntype": "ptn",
+      "nname": "audio_mp3",
+      "identifyProperties": {
+        "imagePath": "pattern9.png"
+      },
+      "cachedProperties": {
+        "boundingRectangle": "[0,0,121,28]"
+      },
+      "image": {
+        "imgPath": "pattern9.png",
+        "rect": "0,0,121,28"
+      }
+    },
+    {
+      "ntype": "ptn",
+      "nname": "hz_320",
+      "identifyProperties": {
+        "imagePath": "pattern10.png"
+      },
+      "cachedProperties": {
+        "boundingRectangle": "[0,0,122,29]"
+      },
+      "image": {
+        "imgPath": "pattern10.png",
+        "rect": "0,0,122,29"
+      }
+    },
+    {
+      "ntype": "ptn",
+      "nname": "hz_441",
+      "identifyProperties": {
+        "imagePath": "pattern11.png"
+      },
+      "cachedProperties": {
+        "boundingRectangle": "[0,0,122,31]"
+      },
+      "image": {
+        "imgPath": "pattern11.png",
+        "rect": "0,0,122,31"
+      }
+    },
+    {
+      "ntype": "ptn",
+      "nname": "hz_480",
+      "identifyProperties": {
+        "imagePath": "pattern12.png"
+      },
+      "cachedProperties": {
+        "boundingRectangle": "[0,0,123,31]"
+      },
+      "image": {
+        "imgPath": "pattern12.png",
+        "rect": "0,0,123,31"
+      }
+    },
+    {
+      "ntype": "ptn",
+      "nname": "kbps_128",
+      "identifyProperties": {
+        "imagePath": "pattern13.png"
+      },
+      "cachedProperties": {
+        "boundingRectangle": "[0,0,123,29]"
+      },
+      "image": {
+        "imgPath": "pattern13.png",
+        "rect": "0,0,123,29"
+      }
+    },
+    {
+      "ntype": "ptn",
+      "nname": "kbps_192",
+      "identifyProperties": {
+        "imagePath": "pattern14.png"
+      },
+      "cachedProperties": {
+        "boundingRectangle": "[0,0,122,29]"
+      },
+      "image": {
+        "imgPath": "pattern14.png",
+        "rect": "0,0,122,29"
+      }
+    },
+    {
+      "ntype": "ptn",
+      "nname": "kbps_256",
+      "identifyProperties": {
+        "imagePath": "pattern15.png"
+      },
+      "cachedProperties": {
+        "boundingRectangle": "[0,0,122,30]"
+      },
+      "image": {
+        "imgPath": "pattern15.png",
+        "rect": "0,0,122,30"
+      }
+    },
+    {
+      "ntype": "ptn",
+      "nname": "kbps_320",
+      "identifyProperties": {
+        "imagePath": "pattern16.png"
+      },
+      "cachedProperties": {
+        "boundingRectangle": "[0,0,122,31]"
+      },
+      "image": {
+        "imgPath": "pattern16.png",
+        "rect": "0,0,122,31"
+      }
+    },
+    {
+      "ntype": "ptn",
+      "nname": "bit_32",
+      "identifyProperties": {
+        "imagePath": "pattern17.png"
+      },
+      "cachedProperties": {
+        "boundingRectangle": "[0,0,124,31]"
+      },
+      "image": {
+        "imgPath": "pattern17.png",
+        "rect": "0,0,124,31"
+      }
+    },
+    {
+      "ntype": "ptn",
+      "nname": "bit_16",
+      "identifyProperties": {
+        "imagePath": "pattern18.png"
+      },
+      "cachedProperties": {
+        "boundingRectangle": "[0,0,121,30]"
+      },
+      "image": {
+        "imgPath": "pattern18.png",
+        "rect": "0,0,121,30"
+      }
+    },
+    {
+      "ntype": "ptn",
+      "nname": "bit_24",
+      "identifyProperties": {
+        "imagePath": "pattern19.png"
+      },
+      "cachedProperties": {
+        "boundingRectangle": "[0,0,122,30]"
+      },
+      "image": {
+        "imgPath": "pattern19.png",
+        "rect": "0,0,122,30"
+      }
+    },
+    {
+      "ntype": "ptn",
+      "nname": "without_effects_check",
+      "identifyProperties": {
+        "imagePath": "pattern20.png"
+      },
+      "cachedProperties": {
+        "boundingRectangle": "[0,0,18,19]"
+      },
+      "image": {
+        "imgPath": "pattern20.png",
+        "rect": "0,0,18,19"
+      }
+    }
+  ]
+}
